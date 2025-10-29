@@ -14,8 +14,8 @@
 ## Технологический стек
 
 - **Java 17+**
-- **Spring Boot 3.2.4**
-- **Spring Cloud 2023.0.1**
+- **Spring Boot 3.5.7**
+- **Spring Cloud 2024.0.2**
 - **Spring Security + JWT**
 - **Spring Data JPA + H2 Database**
 - **Eureka Service Discovery**
